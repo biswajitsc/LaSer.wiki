@@ -2,7 +2,7 @@
 
 Handling encodings
 ------------------
-Most of the LaTeX files are text files or ```cp1252``` encoded files. The following snippet reads from an encoded file.
+Most of the LaTeX and the Extracted Data files are text files or ```cp1252``` encoded files. The following snippet reads from an encoded file.
 ```
 text = open('filename', 'r').read().decode('cp1252', errors='ignore')
 ```
